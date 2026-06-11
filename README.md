@@ -1,4 +1,4 @@
-﻿# Fusion Classifier Placeholder
+# Fusion Classifier Placeholder
 
 ## Description
 
